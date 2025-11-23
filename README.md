@@ -39,6 +39,10 @@ src="https://img.shields.io/twitch/status/korekk_aapiii?logo=twitchsx&style=for-
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Averroes098&theme=radical&hide_border=true&background=240046&stroke=C77DFF&ring=C77DFF&fire=E0AAFF&currStreakLabel=C77DFF&sideLabels=C77DFF&dates=E0AAFF"/>
 </p>
 
+<p align="center">
+  <img src="https://github.com/Averroes098/Averroes098/blob/output/github-contribution-grid-snake-dark.svg"/>
+</p>
+
 
 ### Support Me
 
