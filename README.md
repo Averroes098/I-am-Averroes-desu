@@ -41,11 +41,7 @@ src="https://img.shields.io/twitch/status/korekk_aapiii?logo=twitchsx&style=for-
 
 ---
 
-<!-- Snake Animation -->
-<p align="center">
-  <img src="https://github.com/Averroes098/Averroes098/blob/output/
-    github-contribution-grid-snake-dark.svg"/>
-</p>
+<img width="845" height="276" alt="image" src="https://github.com/user-attachments/assets/1c07bfd2-7086-48c5-882c-0dfbbed15a75" />
 
 ---
 
