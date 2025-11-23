@@ -26,6 +26,8 @@ src="https://img.shields.io/twitter/follow/____Arthurzzzz____?logo=twitter&style
 src="https://img.shields.io/twitch/status/korekk_aapiii?logo=twitchsx&style=for-the-badge&color=0891b2&labelColor=ffffff&label=TWITCH+STATUS" /></a>
 ### Badges
 
+---
+
 <h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
 
 <table width="100%">
