@@ -26,22 +26,52 @@ src="https://img.shields.io/twitter/follow/____Arthurzzzz____?logo=twitter&style
 src="https://img.shields.io/twitch/status/korekk_aapiii?logo=twitchsx&style=for-the-badge&color=0891b2&labelColor=ffffff&label=TWITCH+STATUS" /></a>
 ### Badges
 
-## ⚡️ Stats
+<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
 
-<br>
+<table width="100%">
+  <tr>
+    <td width="50%">
+      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
+      <p align="center">
+        <a href="https://github.com/Averroes098">
+          <img align="center" src="https://github-readme-stats.vercel.app/api?username=Averroes098&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
+      <p align="center">
+        <a href="https://github.com/Averroes098">
+          <img align="center" src="https://streak-stats.demolab.com?user=Averroes098&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
+      <p align="center">
+        <a href="https://github.com/Averroes098">
+          <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=Averroes098&repo=Averroes098&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Pinned Project" />
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
+      <p align="center">
+        <a href="https://github.com/Averroes098">
+          <img align="center" src="https://github-contributor-stats.vercel.app/api?username=Averroes098&limit=2&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Repo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+<br />
 
+<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Averroes098&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=240046&title_color=C77DFF&icon_color=E0AAFF&text_color=C77DFF"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Averroes098&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=240046&title_color=C77DFF&text_color=E0AAFF"/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Averroes098&bg_color=220a28&&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=false" border-radius="15">
 </div>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Averroes098&theme=radical&hide_border=true&background=240046&stroke=C77DFF&ring=C77DFF&fire=E0AAFF&currStreakLabel=C77DFF&sideLabels=C77DFF&dates=E0AAFF"/>
-</p>
-
----
-
-<img width="845" height="276" alt="image" src="https://github.com/user-attachments/assets/1c07bfd2-7086-48c5-882c-0dfbbed15a75" />
 
 ---
 
