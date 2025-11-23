@@ -43,7 +43,8 @@ src="https://img.shields.io/twitch/status/korekk_aapiii?logo=twitchsx&style=for-
 
 <!-- Snake Animation -->
 <p align="center">
-  <img src="https://github.com/Averroes098/Averroes098/blob/output/github-contribution-grid-snake-dark.svg"/>
+  <img src="https://github.com/Averroes098/Averroes098/blob/output/
+    github-contribution-grid-snake-dark.svg"/>
 </p>
 
 ---
