@@ -30,13 +30,14 @@ src="https://img.shields.io/twitch/status/korekk_aapiii?logo=twitchsx&style=for-
 
 <br>
 
-<div align=center>
-  <img width="467" height="195" alt="image" src="https://github.com/user-attachments/assets/4bf683bb-c710-4c30-a518-530c268cc71d" />
-  <img width="495" height="195" alt="image" src="https://github.com/user-attachments/assets/c3538155-26c8-49c2-b545-548f338b5f09" />
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Averroes098&layout=pie)](https://github.com/Averroes098/github-readme-stats)
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Averroes098&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=240046&title_color=C77DFF&icon_color=E0AAFF&text_color=C77DFF"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Averroes098&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=240046&title_color=C77DFF&text_color=E0AAFF"/>
 </div>
 
-<hr>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Averroes098&theme=radical&hide_border=true&background=240046&stroke=C77DFF&ring=C77DFF&fire=E0AAFF&currStreakLabel=C77DFF&sideLabels=C77DFF&dates=E0AAFF"/>
+</p>
 
 
 ### Support Me
